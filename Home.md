@@ -24,4 +24,4 @@ main <:Hello,; :world!;>
 If you want to learn it but don't know other programming languages, you should start with JavaScript.
 
 But, if you want to learn Count and already know some programming, it won't be too hard.
-Start out here: [Tutorial](google.com)
+Start out here: [Tutorial](Tutorial)
