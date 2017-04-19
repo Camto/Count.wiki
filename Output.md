@@ -18,6 +18,6 @@ Any characters in between `:` and `;` make a string.
 
 You can also join strings:
 ```
-confirm (:Hello, ; + :world!;)
+say (:Hello, ; + :world!;)
 ```
 _Remember to use the parenthesis!_
