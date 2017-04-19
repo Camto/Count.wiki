@@ -4,12 +4,13 @@ Count is a programming language that was made for the sake of programming.
 
 Here's a sample:
 ```
-set < :main; [
+set < main [
 	
-	confirm {item<argument1>}
-	confirm {item<argument2>}
+	confirm {item<_1>}
+	confirm {item<_2>}
 	
-	set <:list; <1 2 3 4 5>>
+	declare list
+	set <list <1 2 3 4 5>>
 	
 	confirm list
 	af <list 6>
