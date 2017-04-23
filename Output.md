@@ -3,7 +3,8 @@ Go to the compiler and type:
 say :Hello, world!;
 ```
 Then, press `Compile!`.
-A window should pop up saying `Hello, world!`.
+In the box below `Compile!` some JavaScript code should appear: it's the compiled code!
+If you run it, a window should pop up saying `Hello, world!`.
 That's the main output for Count.
 
 
@@ -12,7 +13,7 @@ Now, in the compiler, type:
 ```
 debug :debugging!;
 ```
-If you open the console in the compiler's tab and click the `console` tab, there should be a message saying `debugging!`
+After running the JavaScript, if you open the console in the compiler's tab and click the `console` tab, there should be a message saying `debugging!`
 
 Any characters in between `:` and `;` make a string.
 
