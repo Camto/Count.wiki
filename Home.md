@@ -1,6 +1,6 @@
 # Welcome to the Count wiki!
 
-Count is a programming language that was made for the sake of programming.
+Count is a programming language that was made because.
 
 Here's a sample:
 ```
